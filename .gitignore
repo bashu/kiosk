@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Game data
+*.sqlite3
+*.sqlite3-*
+
+# Web client
+node_modules/
+src/shopgame/static/
+
+# Environment and secrets
+.env
+.env.*
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Generated from the API schema
+web/openapi.json
+web/src/lib/api-types.ts
